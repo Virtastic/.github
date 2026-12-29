@@ -1,13 +1,13 @@
 # Virtastic
 
-**Classic PC games, in your browser.** Open-source engines compiled to WebAssembly: nothing to install, bring your own legally owned game files.
+**Classic PC games and full desktop apps, in your browser.** Compiled to WebAssembly, so there is nothing to install. For the games, bring your own legally owned game files. We are also building Paneless 2000, a Linux desktop with a classic look.
 
 ## Play
 
 | Project | Play | Source |
 |---|---|---|
-| **Diablo II: Lord of Destruction** (1.13c) | [diablo2.virtastic.app](https://diablo2.virtastic.app) | [d2-web](https://github.com/Virtastic/d2-web) |
-| **Morrowind** (OpenMW) | [morrowind.virtastic.app](https://morrowind.virtastic.app) | [openmw-web](https://github.com/Virtastic/openmw-web) |
+| **Diablo II: Lord of Destruction** (OpenD2, 1.14d) | [play.opend2.com](https://play.opend2.com) | [d2-web](https://github.com/Virtastic/d2-web) |
+| **Morrowind** (OpenTES3, built on OpenMW) | [play.opentes3.com](https://play.opentes3.com) | [OpenTES3](https://github.com/Virtastic/OpenTES3) |
 
 ## Apps
 
