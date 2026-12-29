@@ -14,7 +14,7 @@
 | Project | What it is | Try it | Source |
 |---|---|---|---|
 | **FreeCAD Web** | FreeCAD 1.1.3 compiled to WebAssembly: the real 3D CAD application, running in your browser | [freecad.virtastic.app](https://freecad.virtastic.app) | [freecad-web](https://github.com/Virtastic/freecad-web) |
-| **Paneless 2000** | A Xubuntu-based desktop with a classic turn-of-the-century look, where every control drives the real Linux system behind it | In development | Not public yet |
+| **Paneless 2000** | A Xubuntu-based desktop with a classic turn-of-the-century look, with Control Panel, networking and Command Prompt wired to the real Linux system | In development | Not public yet |
 
 <sub>FreeCAD Web is not affiliated with the FreeCAD project. Paneless 2000 is not affiliated with Microsoft or Ubuntu.</sub>
 
